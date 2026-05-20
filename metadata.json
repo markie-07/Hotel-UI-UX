@@ -1,0 +1,6 @@
+{
+  "name": "Ethereal Retreats",
+  "description": "An exquisite luxury villa and suites booking platform featuring curated private sanctuaries, detailed property explorers, and an interactive payment checkout flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

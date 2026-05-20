@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+
+  --color-primary: #735c00;
+  --color-primary-dark: #5a4800;
+  --color-primary-light: #947a1c;
+  --color-primary-container: #d4af37;
+  --color-on-primary: #ffffff;
+  --color-background: #fbf9f8;
+  --color-background-card: #ffffff;
+  --color-surface: #fbf9f8;
+  --color-text-main: #1b1c1c;
+  --color-text-variant: #4d4635;
+  --color-outline: #7f7663;
+  --color-outline-variant: #d0c5af;
+  --color-luxury-accent: #ffe088;
+  --color-secondary: #5e604d;
+  --color-secondary-container: #e1e1c9;
+  
+  --animate-fade-in: fade-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-slide-up: slide-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.card-shadow {
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.02);
+}
+
+.smooth-shadow {
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.04);
+}
+
+.minimal-input {
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid #7f7663;
+  border-radius: 0;
+  padding: 12px 0;
+  transition: border-color 0.3s ease;
+}
+
+.minimal-input:focus {
+  outline: none;
+  border-bottom-color: #735c00;
+}
